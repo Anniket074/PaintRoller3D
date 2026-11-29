@@ -6,7 +6,7 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/ToyboxGames/Games/PaintRoller/Scene/PaintRoller.unity
+    path: Assets/PaintRoller/Games/PaintRoller/Scene/PaintRoller.unity
     guid: 8a7c45e39e0e1b242b39bdb134f28e74
   m_configObjects:
     com.unity.adaptiveperformance.loader_settings: {fileID: 11400000, guid: df0e1e9b9bad60b409b6807f107b270d,
@@ -15,4 +15,3 @@ EditorBuildSettings:
       guid: 72dff61cbbbc0fb42804e354725b3897, type: 2}
     com.unity.adaptiveperformance.simulator.provider_settings: {fileID: 11400000,
       guid: 36339a5515c542c419aa26466c63d037, type: 2}
-" path="D:\Unity\PaintRoller3D\ProjectSettings\EditorBuildSettings.asset"

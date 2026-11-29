@@ -8,7 +8,7 @@ public static class PaintRollerBuild
     public static void BuildWindows()
     {
         var opts = new BuildPlayerOptions();
-        opts.scenes = new[] { "Assets/ToyboxGames/Games/PaintRoller/Scene/PaintRoller.unity" };
+        opts.scenes = new[] { "Assets/PaintRoller/Games/PaintRoller/Scene/PaintRoller.unity" };
         opts.locationPathName = "Builds/Windows/PaintRoller3D/PaintRoller3D.exe";
         opts.target = BuildTarget.StandaloneWindows64;
         opts.options = BuildOptions.None;
